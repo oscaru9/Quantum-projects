@@ -1,52 +1,89 @@
-# Quantum Physics Research & Development Portfolio
+# Quantum Computing & Scientific Research Portfolio
 
-Welcome to my central quantum research repository. This space serves as a portfolio displaying toy models of the projects I have developed throughout my academic journey.
+A research portfolio showcasing my work in quantum computing, computational physics, and quantum information through mathematical modeling, scientific programming, numerical simulation, experimental data analysis, and machine learning.
 
 ## 🎯 Purpose & Scope
 
-This repository presents a collection of computational projects in quantum information and quantum computing. The projects explore quantum dynamics, noise, and quantum error mitigation through numerical simulations and analysis of quantum circuits, with an emphasis on clear, reproducible, and well-structured computational workflows.
+This repository serves as a central reference for research projects conducted throughout my undergraduate and graduate studies in Physics at the University of Guadalajara.
+
+The currently available project focuses on experimental quantum computing using real IBM Quantum hardware. Additional research projects are summarized below, with public implementations and technical documentation linked as they become available.
+
+## 📂 Project Availability
+
+| Research Project | Availability |
+|---|---|
+| [Experimental Quantum Computing](./Quantum_circuits/) | 🟢 Technical documentation available |
+| Quantum Simulation & Spin Dynamics | 🟡 Portfolio documentation pending |
+| Quantum Error Mitigation | 🟡 Portfolio documentation pending |
+| Quantum Hamiltonian Reconstruction via Machine Learning | 🔒 Collaborative research — source code not public |
+| Multipartite Entanglement & Phase-Space Methods | 🟡 Portfolio documentation pending |
+
+## 🔬 Research Projects
+
+### 1. Experimental Quantum Computing — IBM Quantum
+
+Experimental study of quantum hardware noise and fidelity using real IBM Quantum processors.
+
+- Performed single-qubit quantum state and process tomography.
+- Executed circuits at increasing depths to investigate error accumulation and fidelity degradation.
+- Analyzed experimental measurements and compared the observed behavior with theoretical expectations.
+
+**Tools & Methods:** IBM Quantum, Qiskit, Python, Quantum Tomography, Experimental Data Analysis.
+
+**Project documentation:** [View experimental quantum computing materials](./Quantum_circuits/).
+
+### 2. Quantum Simulation & Spin Dynamics
+
+Development and application of reusable computational tools for numerical simulations of quantum systems.
+
+- Developed reusable Julia routines for quantum operations.
+- Simulated eight-qubit spin-chain dynamics using Suzuki–Trotter decomposition.
+- Compared approximate and exact quantum evolution.
+
+**Tools & Methods:** Julia, Linear Algebra, Numerical Simulation, Algorithm Design.
+
+### 3. Quantum Error Mitigation
+
+Master's research investigating the effectiveness and statistical cost of Probabilistic Error Cancellation (PEC) under different quantum noise models.
+
+- Modeled Markovian quantum noise channels, including bit-flip, depolarizing, and amplitude damping.
+- Implemented PEC and evaluated its performance in simplified quantum circuits and the Swap Test algorithm.
+- Used Monte Carlo simulations to analyze variance, mean squared error, and sampling overhead.
+- Investigated practical sampling overhead on quantum hardware in a separate experimental study.
+
+**Tools & Methods:** Julia, Monte Carlo Methods, Statistical Analysis, Quantum Noise Modeling.
+
+### 4. Quantum Hamiltonian Reconstruction via Machine Learning
+
+Collaborative research project exploring the reconstruction of unknown Hamiltonian coefficients from quantum dynamical data using neural networks.
+
+My contributions included dataset generation, normalization, training-validation-test partitioning, and extending the data generation methodology to randomly generated quantum states.
+
+**Tools & Methods:** Julia, Neural Networks, Data Preprocessing, Numerical Simulation, Inverse Problems.
+
+### 5. Multipartite Entanglement & Phase-Space Methods
+
+Undergraduate research exploring discrete Husimi Q-functions as mathematical tools for characterizing multipartite quantum entanglement.
+
+- Developed computational tools for discrete quantum phase-space representations.
+- Investigated the relationship between phase-space properties and established entanglement measures.
+
+**Tools & Methods:** Mathematical Modeling, Numerical Analysis, Quantum Information.
 
 ---
 
-## 📁 Repository Structure
+## 🛠️ Technologies & Methods
 
-This repository is organized into 5 main research modules. Detailed documentation, execution scripts, and theoretical backgrounds can be found within each respective folder:
+| Category | Tools & Methods |
+|---|---|
+| Programming | Julia, Python |
+| Scientific Computing | Linear Algebra, Numerical Simulation, Monte Carlo Methods |
+| Data Analysis | Statistical Analysis, NumPy, pandas, Matplotlib |
+| Quantum Computing | Qiskit, IBM Quantum, Quantum Circuit Simulation |
+| Machine Learning | Neural Networks, Dataset Generation, Data Preprocessing |
 
-| Module / Folder | Core Topics & Stack | Focus Area |
-| :--- | :--- | :--- |
-| **`01_Spin_Chains/`** | Julia, Open Systems | Dynamics of Suzuki-Trotter spin chains ($N=8$) and Markovian noise models. |
-| **`02_Quantum_Circuits/`** | Qiskit Runtime, Python | Real QPU execution, raw bitstring extraction, and gate-depth error scaling. |
-| **`03_Quantum_Error_Mitigation/`** | Julia / Python, Monte Carlo | Probabilistic Error Cancellation (PEC) implementations on toy circuit models. |
-| **`04_Hamiltonian_Reproduction/`** | Julia, Numerical Methods | Inverse parameter estimation and numerical Hamiltonian learning pipelines. |
-| **`05_Husimi_Phase_Space/`** | Python, Phase Space | Phase-space representations ($Q$-functions) for entanglement classification. |
+## 📄 Code & Documentation Availability
 
----
+This repository is a research portfolio rather than a standalone simulation package. Project summaries describe research activities I have carried out or contributed to; they do not imply that all associated source code or reproducible examples are currently available here.
 
-## 🔬 Overview of Modules
-
-### 1. `Spin_Chains`
-* **Focus:** Numerical simulation of closed quantum dynamics.
-* **Key Features:** Custom Suzuki-Trotter evolution engines.
-
-### 2. `Quantum_Circuits`
-* **Focus:** Hardware noise characterization via IBM Quantum processors.
-* **Key Features:** Real hardware data retrieval using `SamplerV2`, zero-optimization (`optimization_level=0`) circuit layers, and depth-dependent fidelity decay analysis.
-
-### 3. `Quantum_Error_Mitigation`
-* **Focus:** Mitigating hardware noise without additional hardware overhead.
-* **Key Features:** Implementation of Probabilistic Error Cancellation (PEC) algorithms targeting generic noise models.
-
-### 4. `Hamiltonian_Reproduction`
-* **Focus:** System identification and observable benchmarking.
-* **Key Features:** Reconstructing Hamiltonian parameters from simulated measurement outcomes.
-
-### 5. `Husimi_Phase_Space`
-* **Focus:** Phase-space methods for multipartite quantum systems.
-* **Key Features:** Mapping multi-qubit density matrices $\rho$ onto spin-coherent phase-space representations to visualize state topology.
-
----
-
-## 📄 License & Usage
-
-This repository is made available for portfolio review and academic demonstration purposes.
-
+Public materials are linked directly when available. Some implementations are not publicly distributed due to collaborative authorship or pending preparation for public release.
