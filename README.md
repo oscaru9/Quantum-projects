@@ -13,7 +13,7 @@ The currently available project focuses on experimental quantum computing using 
 | Research Project | Availability |
 |---|---|
 | [Experimental Quantum Computing](./Quantum_circuits/) | 🟢 Technical documentation available |
-| [Quantum Simulation & Spin Dynamics] (./Quantum-simulations/) | 🟢 Technical documentation available |
+| [Quantum Simulation & Spin Dynamics](./Quantum-simulations/) | 🟢 Technical documentation available |
 | Quantum Error Mitigation | 🟡 Portfolio documentation pending |
 | Quantum Hamiltonian Reconstruction via Machine Learning | 🔒 Collaborative research — source code not public |
 | Multipartite Entanglement & Phase-Space Methods | 🟡 Portfolio documentation pending |
